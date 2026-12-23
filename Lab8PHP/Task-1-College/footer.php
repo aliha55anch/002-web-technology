@@ -1,0 +1,1 @@
+<p>Footer: Copyright &copy; <?php echo date("Y"); ?> All Right Reserved. </p>

@@ -1,0 +1,5 @@
+<?php
+
+$UniName = "NUML University";
+
+?>
